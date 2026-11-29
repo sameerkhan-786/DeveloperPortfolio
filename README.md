@@ -16,3 +16,9 @@ Beginner Developer Ecosystem Portfolio by Sameer Khan.
 - ![Backup demo](Screenshots/backup_demo.png)
 - ![GitHub profile](Screenshots/github_profile.png)
 - ![LinkedIn profile](Screenshots/linkedin_profile.png)
+
+## Screenshots
+- ![Backup demo](Screenshots/backup_demo.png)
+- ![GitHub profile](Screenshots/github_profile.png)
+- ![LinkedIn profile](Screenshots/linkedin_profile.png)
+- ![LinkedIn project](Screenshots/linkedin_projects.png)
