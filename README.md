@@ -10,12 +10,7 @@ Beginner Developer Ecosystem Portfolio by Sameer Khan.
 
 ## Links
 - GitHub: https://github.com/sameerkhan-786
-- LinkedIn: <apna-linkedin-url>
-
-## Screenshots
-- ![Backup demo](Screenshots/backup_demo.png)
-- ![GitHub profile](Screenshots/github_profile.png)
-- ![LinkedIn profile](Screenshots/linkedin_profile.png)
+- LinkedIn: https://www.linkedin.com/in/sameer-khan-034953435
 
 ## Screenshots
 - ![Backup demo](Screenshots/backup_demo.png)
