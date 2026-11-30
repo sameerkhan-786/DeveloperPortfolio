@@ -4,7 +4,7 @@
 |---|---|
 | CPU | Intel(R) Core(TM) i3-2370M CPU @ 2.40GHz, 4 cores |
 | RAM | 2.8Gi total, 2.4Gi available |
-| Storage | 722.9M, SSD |
+| Storage | 1007G, SSD |
 | OS | Ubuntu 26.04.1 LTS, kernel 6.18.54.1-microsoft-standard-WSL2 |
 
 ## Binary Number Representation
